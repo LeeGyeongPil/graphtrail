@@ -5,6 +5,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+### Security
+
+- Bump the `minimatch` override to 11.0.10 for GHSA-cf2h-pxjq-68xw. It is a dev-only transitive dependency of `@vscode/vsce` and is not part of the published runtime.
+
 ## [0.2.3]
 
 ### Fixed
